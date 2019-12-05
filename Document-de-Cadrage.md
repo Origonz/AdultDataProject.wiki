@@ -24,9 +24,9 @@ Au cas où ils refuseraient de nous fournir leurs données ou qu'on ait pas de r
 
 ## Travaux importants liés au projet
 
-- [Pornhub Insight] (https://www.pornhub.com/insights/)
-- [Deep Inside] (http://www.google.com "lien vers un article")
-- [Pornography Statistics] (https://www.covenanteyes.com/pornstats/)
+- [Pornhub Insight](https://www.pornhub.com/insights/)
+- [Deep Inside](http://www.google.com "lien vers un article")
+- [Pornography Statistics](https://www.covenanteyes.com/pornstats/)
 
 A partir des même données on souhaite réduire les dépenses énergétiques lié à ce contenu en évitant les vidéos qui ont trop peu de vue.
 
