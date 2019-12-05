@@ -37,7 +37,7 @@ A partir des même données on souhaite réduire les dépenses énergétiques li
     - 05/12/2019 : Organisation + wiki
     - 20/12/2019 : ???
 - Roles : 
-         * Pre-traitement donnée : Valentin
+    - Pre-traitement donnée : Valentin
 
 ## Scan des esquisses finales
 
