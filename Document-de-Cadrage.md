@@ -14,7 +14,7 @@ La visualisation s'adresse à tous que le sujet intéresse.
 - etc..
 
 - Permettre aux vidéastes d'identifier les catégories qui font le "buzz" et de plus s'investir dans ces catégories si ce n'était pas encore le cas
--Identifier les caractéristiques des vidéos qui ne font que très peu de vues et consomment de l'énergie en stockage pour rien
+- Identifier les caractéristiques des vidéos qui ne font que très peu de vues et consomment de l'énergie en stockage pour rien
 - Déterminer les moments de la semaine ou la consommation risque d'être la plus importante, notamment pour permettre aux opérateurs de s'adapter
 
 ## Sources de données choisies
