@@ -41,4 +41,11 @@ A partir des même données on souhaite réduire les dépenses énergétiques li
 
 ## Scan des esquisses finales
 
-    Si votre projet a évolué depuis, en créer de nouvelles.
+La popularité des catégories en fonction du temps.
+[[images/graph1.jpg]]
+
+L'évolution du nombre de vue suivant les jours de la semaine.
+[[images/graph2.jpg]]
+
+L'impact des informations sur le nombre de vue.
+[[images/graph3.jpg]]
